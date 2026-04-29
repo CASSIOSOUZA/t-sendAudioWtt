@@ -1,0 +1,7 @@
+node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+.wwebjs*
+package-lock.json
+*.log
+*.ptt.ogg
